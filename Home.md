@@ -1,1 +1,1 @@
-Welcome to the AdminLTE wiki!
+Welcome to the Pi-hole Admin wiki!
