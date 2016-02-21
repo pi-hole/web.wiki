@@ -1,20 +1,20 @@
 #### Unreleased
 ##### Added
-- Charts on the main page (Ads vs Total, etc) #25
-- Query-log in sidebar #25
-- More stats in api.php #25
-- Special theme coloring for Android and IOS browsers #35
+- Charts on the main page (Ads vs Total, etc) [#25](https://github.com/pi-hole/AdminLTE/pull/25)
+- Query-log in sidebar [#25](https://github.com/pi-hole/AdminLTE/pull/25)
+- More stats in api.php [#25](https://github.com/pi-hole/AdminLTE/pull/25)
+- Special theme coloring for Android and IOS browsers [#35](https://github.com/pi-hole/AdminLTE/pull/35)
 
 ##### Removed
-- Coinbase donation link #33
-- "More Info" buttons #25
+- Coinbase donation link [#33](https://github.com/pi-hole/AdminLTE/pull/33)
+- "More Info" buttons [#25](https://github.com/pi-hole/AdminLTE/pull/25)
 
 ##### Bugfixes
-- Loads all needed files from local storage #41
-- Fixed slowdown caused by animations on mobile deveices #38
+- Loads all needed files from local storage [#41](https://github.com/pi-hole/AdminLTE/pull/41)
+- Fixed slowdown caused by animations on mobile deveices [#38](https://github.com/pi-hole/AdminLTE/pull/38)
 
 ##### Misc
-- Modified upper right info popup #36
+- Modified upper right info popup [#36](https://github.com/pi-hole/AdminLTE/pull/36)
 
 #### [1.0.0] - 2016-01-31
 Initial version after splitting off of the main repo's version system
