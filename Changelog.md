@@ -1,4 +1,7 @@
 #### Unreleased
+Nothing...
+
+#### [v1.1.0] - 2016-02-21
 ##### Added
 - Charts on the main page (Ads vs Total, etc) [#25](https://github.com/pi-hole/AdminLTE/pull/25)
 - Query-log in sidebar [#25](https://github.com/pi-hole/AdminLTE/pull/25)
