@@ -1,0 +1,2 @@
+### Is there an easy way to update the dashboard?
+A normal pi-hole installation will update the dashboard on a weekly basis through a cron job. Sometimes there is an additional bugfix that you might want to try out now before the weekly update takes place. In `/usr/local/bin` is a script that is called `updateDashboard.sh`. If you run this script it will (only) update the dashboard to the latest master of the AdminLTE pi-hole version.
