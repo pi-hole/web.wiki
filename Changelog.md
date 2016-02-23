@@ -1,6 +1,10 @@
 #### Unreleased
 Nothing...
 
+#### [1.1.3] - 2016-02-23
+##### Bugfixes
+- Removed hardcoded "GMT" timezone from `date_create()` calls. Resolves [issue brought up on reddit](https://us.reddit.com/r/pihole/comments/46xd49/pihole_253_released/d0awwe5)
+
 #### [1.1.2] - 2016-02-22
 ##### Bugfixes
 - api.php now returns summary when called without params [#342](https://github.com/pi-hole/pi-hole/issues/342)
