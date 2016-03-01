@@ -1,5 +1,14 @@
 #### Unreleased
-Nothing...
+##### Added
+- Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)
+- Popup when you have Javascript disabled. Without Javascript, the interface will not fully work [#48](https://github.com/pi-hole/AdminLTE/pull/48)
+
+##### Bugfixes
+- Graph was using wrong timezone (unless you're in GMT) [#46](https://github.com/pi-hole/AdminLTE/pull/46)
+- Graph tooltip had wrong color for total queries [#50](https://github.com/pi-hole/AdminLTE/pull/50)
+
+##### Misc
+- Changed graph colors to match top boxes. [#50](https://github.com/pi-hole/AdminLTE/pull/50)
 
 #### [1.1.3] - 2016-02-23
 ##### Bugfixes
