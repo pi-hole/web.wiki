@@ -4,7 +4,6 @@
 - Popup when you have Javascript disabled. Without Javascript, the interface will not fully work [#48](https://github.com/pi-hole/AdminLTE/pull/48)
 
 ##### Bugfixes
-- Graph was using wrong timezone (unless you're in GMT) [#46](https://github.com/pi-hole/AdminLTE/pull/46)
 - Graph tooltip had wrong color for total queries [#50](https://github.com/pi-hole/AdminLTE/pull/50)
 
 ##### Misc
