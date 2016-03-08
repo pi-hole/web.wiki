@@ -9,9 +9,13 @@
 ##### Misc
 - Changed graph colors to match top boxes. [#50](https://github.com/pi-hole/AdminLTE/pull/50)
 
+#### [1.1.5] - 2016-03-07
+##### Bugfixes
+- Fixed Query Log failing to refresh [4f20cc6](https://github.com/pi-hole/AdminLTE/commit/4f20cc6627148d77f678455876f34eb9a49575b6)
+
 #### [1.1.4] - 2016-03-02
 ##### Bugfixes
-- Fixed Query Log showing weird values [725d0d](https://github.com/pi-hole/AdminLTE/commit/725d0de52af7fcbc159afebcd86fc8d6a8a75a3c)
+- Fixed Query Log showing weird values [725d0de](https://github.com/pi-hole/AdminLTE/commit/725d0de52af7fcbc159afebcd86fc8d6a8a75a3c)
 
 #### [1.1.3] - 2016-02-23
 ##### Bugfixes
