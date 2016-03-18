@@ -5,9 +5,14 @@
 
 ##### Bugfixes
 - Graph tooltip had wrong color for total queries [#50](https://github.com/pi-hole/AdminLTE/pull/50)
+- Query Log should actually work now [#62](https://github.com/pi-hole/AdminLTE/pull/62)
+- Fix divide by zero [#55](https://github.com/pi-hole/AdminLTE/issues/55)
+- Fixed Query Type graph tooltip [#54](https://github.com/pi-hole/AdminLTE/issues/54)
 
 ##### Misc
 - Changed graph colors to match top boxes. [#50](https://github.com/pi-hole/AdminLTE/pull/50)
+- Query Log now shows whether the domain was blocked [#58](https://github.com/pi-hole/AdminLTE/pull/58)
+- Improved domain checking time [#59](https://github.com/pi-hole/AdminLTE/pull/59)
 
 #### [1.1.5] - 2016-03-07
 ##### Bugfixes
