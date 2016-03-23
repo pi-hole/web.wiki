@@ -2,6 +2,7 @@
 ##### Added
 - ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
 - Popup when you have Javascript disabled. Without Javascript, the interface will not fully work [#48](https://github.com/pi-hole/AdminLTE/pull/48)
+- Query Log now shows whether the domain was blocked [#58](https://github.com/pi-hole/AdminLTE/pull/58)
 
 ##### Bugfixes
 - Graph tooltip had wrong color for total queries [#50](https://github.com/pi-hole/AdminLTE/pull/50)
@@ -11,7 +12,6 @@
 
 ##### Misc
 - Changed graph colors to match top boxes. [#50](https://github.com/pi-hole/AdminLTE/pull/50)
-- Query Log now shows whether the domain was blocked [#58](https://github.com/pi-hole/AdminLTE/pull/58)
 - Improved domain checking time [#59](https://github.com/pi-hole/AdminLTE/pull/59)
 
 #### [1.1.5] - 2016-03-07
