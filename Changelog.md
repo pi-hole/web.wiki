@@ -1,6 +1,9 @@
 #### Unreleased
 ##### Added
 - ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
+
+#### [1.1.6] - 2016-03-23
+##### Added
 - Popup when you have Javascript disabled. Without Javascript, the interface will not fully work [#48](https://github.com/pi-hole/AdminLTE/pull/48)
 - Query Log now shows whether the domain was blocked [#58](https://github.com/pi-hole/AdminLTE/pull/58)
 
