@@ -2,6 +2,7 @@
 ##### Added
 - ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
 
+#### [1.1.7] - 2016-03-31
 ##### Bugfixes
 - The stats should load faster now, as we are now only loading needed files once instead of four times! [#64](https://github.com/pi-hole/AdminLTE/pull/64)
 
