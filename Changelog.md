@@ -1,3 +1,6 @@
+##### Unreleased
+- ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
+
 #### [1.2] - 2016-04-16
 - `[TWEAK]` - Animations are now turned off, after many requests. Toggle to come in future. [#75](../pull/75)
 - `[FIX]` - Status icon actually means something now. Monitors if `dnsmasq` is running. [#71](../pull/71)
