@@ -8,7 +8,7 @@
 - `[FIX]` - Query Log page no longer falls over when you have a high number of blocked domains (e.g mahakala list) [#74](../pull/74) (fixes [#73](../issues/73))
 - `[FIX]` - `/etc/pihole/gravity.list` and `-` are no longer shown in Top Ads list
 - `[TWEAK]` - Moved away from the ugly radar chart for top clients (it got messy when there were a lot of clients), instead they're now displayed as a list. 
-- `[NEW]` - Hostnames can now be displayed! This needs to be set up manually, however all you need to do is add your clients to `/etc/hosts` (if they're not already) like so `192.168.x.x <hostname>` [#78](../pull/78)
+- `[NEW]` - Hostnames can now be displayed! This needs to be set up manually, however all you need to do is add your clients to `/etc/hosts` (if they're not already) like so `192.168.x.x <hostname>` (separated with a tab) [#78](../pull/78)
 
 
 #### [1.1.7] - 2016-03-31
