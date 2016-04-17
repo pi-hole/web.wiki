@@ -1,4 +1,4 @@
-##### Unreleased
+#### Unreleased
 - ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
 
 #### [1.2] - 2016-04-16
