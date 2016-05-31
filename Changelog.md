@@ -1,5 +1,12 @@
 #### Unreleased
-- ~~Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. Uses a password to modify the lists [#49](https://github.com/pi-hole/AdminLTE/pull/49)~~ Will not be released until sudo issue is resolved
+- `[NEW]` - Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. [#88](../pull/88)
+- `[NEW]` - Added update prompt because of the new functionality [3f66e9](https://github.com/pi-hole/AdminLTE/commit/3f66e9015ab73dadf5cb8f07f3aa3fe30d678fbe)
+- `[NEW]` - Implement CSP, move JS out of main HTML, and remove Paypal tracking pixel [#89](../pull/89)
+- `[NEW]` - Add update notifications for Pi-hole and the web interface [#92](../pull/92)
+- `[FIX]` - Fix XSS bug in hosts list [#84](../pull/84)
+- `[FIX]` - Split lines in `/etc/hosts` at any whitespace, not just tabs [#85](../pull/85)
+- `[FIX]` - Add `bootstrap.min.css.map` to appease the demands of the dev console [#87](../pull/87)
+- `[MOD]` - Add mobile support to the JS disabled alert [#94](../pull/94)
 
 #### [1.2] - 2016-04-16
 - `[TWEAK]` - Animations are now turned off, after many requests. Toggle to come in future. [#75](../pull/75)
