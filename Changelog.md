@@ -1,4 +1,4 @@
-#### Unreleased
+#### [1.3] - 2016-06-11
 - `[NEW]` - Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. [#88](../pull/88)
 - `[NEW]` - Added update prompt because of the new functionality [3f66e9](https://github.com/pi-hole/AdminLTE/commit/3f66e9015ab73dadf5cb8f07f3aa3fe30d678fbe)
 - `[NEW]` - Implement CSP, move JS out of main HTML, and remove Paypal tracking pixel [#89](../pull/89)
