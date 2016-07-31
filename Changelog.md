@@ -1,3 +1,10 @@
+#### Unreleased
+- `[NEW]` - Add CPU temp to status header. The icon becomes red with temps > 45C. [#106](../pull/106)
+- `[NEW]` - Log white/blacklist failures. Also allow for a custom hostname to be used to white/blacklist. [#108](../pull/108)
+- `[MOD]` - Slight changes to how we get the versions in the footer. [#104](../pull/104)
+- `[FIX]` - Fix how we handle CORS. Also allow localhost to white/blacklist domains. [#112](../pull/112)
+- `[MOD]` - Change logo to a more generic one, while we look into a new logo!
+
 #### [1.3] - 2016-06-11
 - `[NEW]` - Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. [#88](../pull/88)
 - `[NEW]` - Added update prompt because of the new functionality [3f66e9](https://github.com/pi-hole/AdminLTE/commit/3f66e9015ab73dadf5cb8f07f3aa3fe30d678fbe)
