@@ -3,6 +3,8 @@
 - `[NEW]` - Log white/blacklist failures. Also allow for a custom hostname to be used to white/blacklist. [#108](../pull/108)
 - `[FIX]` - Make tables responsive (query log, top clients, etc). [#111](../pull/111) [#119](../pull/119)
 - `[FIX]` - Fix how we handle CORS. Also allow localhost to white/blacklist domains. [#112](../pull/112)
+- `[FIX]` - Fix possible XSS attack through white/blacklist. [#120](../pull/120)
+- `[FIX]` - Fix possible access to unauthorized files through `php/get.php` [#123](../pull/123)
 - `[MOD]` - Slight changes to how we get the versions in the footer. [#104](../pull/104)
 - `[MOD]` - Change logo to a more generic one, while we look into a new logo!
 
