@@ -7,6 +7,7 @@
 - `[FIX]` - Fix possible access to unauthorized files through `php/get.php` [#123](../pull/123)
 - `[MOD]` - Slight changes to how we get the versions in the footer. [#104](../pull/104)
 - `[MOD]` - Change logo to a more generic one, while we look into a new logo!
+- `[NEW]` - Add responsive design to layout [23f958] (https://github.com/pi-hole/AdminLTE/commit/23f958eed6de51d6045effd768c9be63ef7e7132)
 
 #### [1.3] - 2016-06-11
 - `[NEW]` - Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. [#88](../pull/88)
