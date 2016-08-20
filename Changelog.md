@@ -1,4 +1,4 @@
-#### Unreleased
+#### [1.4] - 2016-08-19
 - `[NEW]` - Add CPU temp to status header. The icon becomes red with temps > 45C. [#106](../pull/106)
 - `[NEW]` - Log white/blacklist failures. Also allow for a custom hostname to be used to white/blacklist. [#108](../pull/108)
 - `[FIX]` - Make tables responsive (query log, top clients, etc). [#111](../pull/111) [#119](../pull/119)
