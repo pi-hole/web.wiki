@@ -6,7 +6,7 @@
 - `[FIX]` - Fix possible XSS attack through white/blacklist. [#120](../pull/120)
 - `[FIX]` - Fix possible access to unauthorized files through `php/get.php` [#123](../pull/123)
 - `[MOD]` - Slight changes to how we get the versions in the footer. [#104](../pull/104)
-- `[MOD]` - Change logo to a more generic one, while we look into a new logo!
+- `[MOD]` - Change logo to the new one! [#125](../pull/125)
 
 #### [1.3] - 2016-06-11
 - `[NEW]` - Whitelist/Blacklist interface! Requires the latest version (currently unreleased) of Pi-hole. [#88](../pull/88)
