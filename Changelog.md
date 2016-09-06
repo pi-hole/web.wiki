@@ -1,5 +1,5 @@
 #### [Unreleased]
-- '[FIX]' - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129)
+- `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129)
 
 #### [1.4] - 2016-08-19
 - `[NEW]` - Add CPU temp to status header. The icon becomes red with temps > 45C. [#106](../pull/106)
