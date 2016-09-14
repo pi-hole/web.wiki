@@ -3,6 +3,7 @@
 #### [Unreleased]
 - `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129)
 - `[TWEAK]` - Remove `pi.hole` and `hostname` entries from web stats for more accurate results. [#134](https://github.com/pi-hole/AdminLTE/pull/134)
+- `[TWEAK]` - apple-touch-icon is now png [#139](https://github.com/pi-hole/AdminLTE/pull/139)
 
 #### [1.4] - 2016-08-19
 - `[NEW]` - Add CPU temp to status header. The icon becomes red with temps > 45C. [#106](../pull/106)
