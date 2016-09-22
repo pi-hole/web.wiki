@@ -1,10 +1,11 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
 #### [Unreleased]
-- `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129)
+- `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129) (@Fourdee)
 - `[TWEAK]` - Remove `pi.hole` and `hostname` entries from web stats for more accurate results. [#134](https://github.com/pi-hole/AdminLTE/pull/134)
-- `[TWEAK]` - apple-touch-icon is now png [#139](https://github.com/pi-hole/AdminLTE/pull/139)
+- `[TWEAK]` - apple-touch-icon is now png [#139](https://github.com/pi-hole/AdminLTE/pull/139) (@JdenHartog)
 - `[FIX]` - Fix for PHP errors in lighttpd error log. [#141](https://github.com/pi-hole/AdminLTE/pull/141)
+- `[TWEAK`] - Updated URL and fixed the text styling of GitHub [#135](https://github.com/pi-hole/AdminLTE/pull/135) (@rappo)
 
 #### [1.4] - 2016-08-19
 - `[NEW]` - Add CPU temp to status header. The icon becomes red with temps > 45C. [#106](../pull/106)
