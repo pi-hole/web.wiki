@@ -1,5 +1,8 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
+#### DEV
+- [`TWEAK`] - No longer show the pop up when update is available, it annoys folk. [db56b00](https://github.com/pi-hole/AdminLTE/commit/db56b00446375934a03a307ed6a1d7c389e3fafa)
+
 #### [1.4.1] - 2016-09-24
 - `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129) (@Fourdee)
 - `[TWEAK]` - Remove `pi.hole` and `hostname` entries from web stats for more accurate results. [#134](https://github.com/pi-hole/AdminLTE/pull/134)
@@ -31,10 +34,10 @@
 - `[TWEAK]` - Animations are now turned off, after many requests. Toggle to come in future. [#75](../pull/75)
 - `[FIX]` - Status icon actually means something now. Monitors if `dnsmasq` is running. [#71](../pull/71)
 - `[FIX]` - Fix for High CPU usage caused by "PHP Warning" flooding the journal[#69](../pull/69)
-- `[FIX]` - Query Log page no longer falls over when you have a high number of blocked domains (e.g mahakala list) [#74](../pull/74) (fixes [#73](../issues/73))
+- `[FIX]` - Query Log page no longer falls over when you have a high number of blocked domains (e.g Mahakala list) [#74](../pull/74) (fixes [#73](../issues/73))
 - `[FIX]` - `/etc/pihole/gravity.list` and `-` are no longer shown in Top Ads list
-- `[TWEAK]` - Moved away from the ugly radar chart for top clients (it got messy when there were a lot of clients), instead they're now displayed as a list. 
-- `[NEW]` - Hostnames can now be displayed! This needs to be set up manually, however all you need to do is add your clients to `/etc/hosts` (if they're not already) like so `192.168.x.x <hostname>` (separated with a tab) [#78](../pull/78)
+- `[TWEAK]` - Moved away from the ugly radar chart for top clients (it got messy when there were a lot of clients), instead, they're now displayed as a list. 
+- `[NEW]` - Hostnames can now be displayed! This needs to be set up manually, however, all you need to do is add your clients to `/etc/hosts` (if they're not already) like so `192.168.x.x <hostname>` (separated by a tab) [#78](../pull/78)
 
 
 #### [1.1.7] - 2016-03-31
@@ -89,7 +92,7 @@
 
 ##### Bugfixes
 - Loads all needed files from local storage [#41](https://github.com/pi-hole/AdminLTE/pull/41)
-- Fixed slowdown caused by animations on mobile deveices [#38](https://github.com/pi-hole/AdminLTE/pull/38)
+- Fixed slowdown caused by animations on mobile devices [#38](https://github.com/pi-hole/AdminLTE/pull/38)
 
 ##### Misc
 - Modified upper right info popup [#36](https://github.com/pi-hole/AdminLTE/pull/36)
