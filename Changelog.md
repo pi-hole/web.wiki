@@ -3,6 +3,9 @@
 #### DEV
 - [`TWEAK`] - No longer show the pop up when update is available, it annoys folk. [db56b00](https://github.com/pi-hole/AdminLTE/commit/db56b00446375934a03a307ed6a1d7c389e3fafa)
 
+#### [1.4.2] - 2016-10-01
+- `[FIX]` - Single digit dates not longer cause issues with log parsing... [#151](https://github.com/pi-hole/AdminLTE/pull/151)
+
 #### [1.4.1] - 2016-09-24
 - `[FIX]` - Fix temperature output on various devices [#129](https://github.com/pi-hole/AdminLTE/pull/129) (@Fourdee)
 - `[TWEAK]` - Remove `pi.hole` and `hostname` entries from web stats for more accurate results. [#134](https://github.com/pi-hole/AdminLTE/pull/134)
