@@ -7,7 +7,7 @@
 - `[PERF]` - Performance enhancements in the log parsing [#156](https://github.com/pi-hole/AdminLTE/pull/156) (@akoebbe)
 - `[FIX]` - An issue where gravity count was double the actual number [#167](https://github.com/pi-hole/AdminLTE/pull/167)
 - `[NEW]` - Add hostname to `Forwarding Destinations` chart if it is found in `/etc/hosts` [#168](https://github.com/pi-hole/AdminLTE/pull/168)
-
+- `[FIX]` - PHP 5.3 support [#160](https://github.com/pi-hole/AdminLTE/pull/160)
 
 #### [1.4.2] - 2016-10-01
 - `[FIX]` - Single digit dates not longer cause issues with log parsing... [#151](https://github.com/pi-hole/AdminLTE/pull/151)
