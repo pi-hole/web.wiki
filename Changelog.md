@@ -1,5 +1,8 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
+#### [1.4.3.1] - 2016-10-18
+- `[FIX]` Revert pull[#154](https://github.com/pi-hole/AdminLTE/pull/154), as it is causing loading issues [#171](https://github.com/pi-hole/AdminLTE/pull/171)
+
 #### [1.4.3] - 2016-10-17
 - `[TWEAK]` - No longer show the pop up when update is available, it annoys folk. [#164](https://github.com/pi-hole/AdminLTE/pull/164)
 - `[FIX]` - Prevent PHP errors by setting default timezone [#154](https://github.com/pi-hole/AdminLTE/pull/154) (@das7pad)
