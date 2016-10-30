@@ -1,5 +1,8 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
+#### [1.4.4.1] - 2016-10-29
+- `[FIX]` - Revert a change that stopped the graphs from working!
+
 #### [1.4.4] - 2016-10-29
 - `[NEW]` - A button to pause and resume ad-blocking on your network! [#173](https://github.com/pi-hole/AdminLTE/pull/173) ([@tuplink](https://github.com/tuplink))
 - `[FIX]` - Further XSS protection on the whitelist/blacklist page. [#172](https://github.com/pi-hole/AdminLTE/pull/172)
