@@ -1,5 +1,30 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
+#### [1.5] - 2016-12-XX
+- `[TWEAK]` - Improve speed of getSummaryData() #223
+- `[FIX]` - Secure pause resume plus general security fixes #188
+- `[TWEAK]` - Keep main diagram updated #216
+- `[TWEAK]` - Add additional pagination control above table in "Query Log" #215
+- `[TWEAK]` - Add jsonForceObject flag to enable JSON_FORCE_OBJECT #214
+- `[FIX]` - Show the main diagram also if log has been flushed during the day #211
+- `[NEW]` - Update ad-serving domains from web UI #201
+- `[TWEAK]` - Add option to show *all* recent queries at once #195
+- `[NEW]` - Add server-side **password protection for the web interface** #197
+- `[NEW]` - Provide links in all three tables on the main page to get the corresponding queries #207
+- `[NEW]` - Query list of ad-serving domains via Web UI #209
+- `[NEW]` - Help Center to the Web UI #208
+- `[NEW]` - App-like behavior on mobile devices #203
+- `[NEW]` - Increase temporal resolution in main diagram from 1h to 10min #191
+- `[TWEAK]` - Skip last datapoint in main diagram #199
+- `[NEW]` - Display CPU and I/O utilization (load) #192
+- `[NEW]` - Be able to display CPU temperature in Fahrenheit #196
+- `[NEW]` - Add possibility to black-/whitelist entries on the Queries page #194
+- `[TWEAK]` - Upgrade Chart.js engine from v1.0.1 to v2.3.0 #187
+- `[FIX]` - Fix Gravity Count logic #185
+- `[TWEAK]` - Add NewVotex SVG with field ID's #180
+- `[FIX]` - Stop PHP from crashing if there aren't enough queries to make a graph #181
+- `[FIX]` - Make status logo show in all browsers #179
+
 #### [1.4.4.1] - 2016-10-29
 - `[FIX]` - Revert a change that stopped the graphs from working!
 
