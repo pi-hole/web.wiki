@@ -1,6 +1,6 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
-#### [1.5] - 2016-12-XX
+#### [1.5] - 2016-12-XX <-- Work in progress, not yet released!
 - `[TWEAK]` - Improve speed of getSummaryData() #223
 - `[FIX]` - Secure pause resume plus general security fixes #188
 - `[TWEAK]` - Keep main diagram updated #216
