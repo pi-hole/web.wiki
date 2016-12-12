@@ -1,13 +1,18 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
 #### [1.5] - 2016-12-XX <-- Work in progress, not yet released!
+
+- `[TWEAK]` - Show more detailed output of version if not on branch `master` [#234](https://github.com/pi-hole/AdminLTE/pull/234)
+- `[TWEAK]` - Show percentage when placing mouse on progress bars [#233](https://github.com/pi-hole/AdminLTE/pull/233) [#235](https://github.com/pi-hole/AdminLTE/pull/235)
+- `[NEW]` - Be able to exclude certain domains / clients from being shown in Top Lists [#232](https://github.com/pi-hole/AdminLTE/pull/232)
+- `[FIX]` - Don't recommend to update when on development branch [#231](https://github.com/pi-hole/AdminLTE/pull/231)
 - `[TWEAK]` - Improve speed of getSummaryData() [#223](https://github.com/pi-hole/AdminLTE/pull/223)
 - `[FIX]` - Secure pause resume plus general security fixes [#188](https://github.com/pi-hole/AdminLTE/pull/188)
 - `[TWEAK]` - Keep main diagram updated [#216](https://github.com/pi-hole/AdminLTE/pull/216)
 - `[TWEAK]` - Add additional pagination control above table in "Query Log" [#215](https://github.com/pi-hole/AdminLTE/pull/215)
 - `[TWEAK]` - Add jsonForceObject flag to enable JSON_FORCE_OBJECT [#214](https://github.com/pi-hole/AdminLTE/pull/214)
 - `[FIX]` - Show the main diagram also if log has been flushed during the day [#211](https://github.com/pi-hole/AdminLTE/pull/211)
-- `[NEW]` - Update ad-serving domains from web UI [#201](https://github.com/pi-hole/AdminLTE/pull/201)
+- `[NEW]` - Update ad-serving domains from web UI [#201](https://github.com/pi-hole/AdminLTE/pull/201) [#237](https://github.com/pi-hole/AdminLTE/pull/237)
 - `[TWEAK]` - Add option to show *all* recent queries at once [#195](https://github.com/pi-hole/AdminLTE/pull/195)
 - `[NEW]` - Add server-side **password protection for the web interface** [#197](https://github.com/pi-hole/AdminLTE/pull/197)
 - `[NEW]` - Provide links in all three tables on the main page to get the corresponding queries [#207](https://github.com/pi-hole/AdminLTE/pull/207)
