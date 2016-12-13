@@ -1,7 +1,8 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
-#### [1.5] - 2016-12-XX <-- Work in progress, not yet released!
+#### [Dev] - 2016-12-XX <-- Work in progress, not yet released!
 
+- `[NEW]` - Apply API_QUERY_LOG_SHOW to API result [#240](https://github.com/pi-hole/AdminLTE/pull/240) [#241](https://github.com/pi-hole/AdminLTE/pull/241)
 - `[TWEAK]` - Show more detailed output of version if not on branch `master` [#234](https://github.com/pi-hole/AdminLTE/pull/234)
 - `[TWEAK]` - Show percentage when placing mouse on progress bars [#233](https://github.com/pi-hole/AdminLTE/pull/233) [#235](https://github.com/pi-hole/AdminLTE/pull/235)
 - `[NEW]` - Be able to exclude certain domains / clients from being shown in Top Lists [#232](https://github.com/pi-hole/AdminLTE/pull/232)
