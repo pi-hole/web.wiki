@@ -1,5 +1,16 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
+#### [[#239](https://github.com/pi-hole/AdminLTE/pull/239)]
+- `[NEW]` - Settings page [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Online networking information [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - **integrated Pi-Hole DHCP server** [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Upstream DNS server settings [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Online interface to completely disable logging [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Possibility to edit entries not to by shown in Top Lists [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Ability to limit results shown in Query Logs [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - Boxed layout option (useful on large screens, user-selectable) [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - System administration options: `Restart system`, `Restart DNS server`, `Flush logs` [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+
 #### [Dev] - 2016-12-XX <-- Work in progress, not yet released!
 
 - `[NEW]` - Apply API_QUERY_LOG_SHOW to API result [#240](https://github.com/pi-hole/AdminLTE/pull/240) [#241](https://github.com/pi-hole/AdminLTE/pull/241)
