@@ -12,7 +12,7 @@
 - `[NEW]` - System administration options: `Restart system`, `Restart DNS server`, `Flush logs` [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 
 #### [Dev] - 2016-12-XX <-- Work in progress, not yet released!
-
+- `[FIX]` - New gravity count logic [#244](https://github.com/pi-hole/AdminLTE/pull/244)
 - `[NEW]` - Apply API_QUERY_LOG_SHOW to API result [#240](https://github.com/pi-hole/AdminLTE/pull/240) [#241](https://github.com/pi-hole/AdminLTE/pull/241)
 - `[TWEAK]` - Show more detailed output of version if not on branch `master` [#234](https://github.com/pi-hole/AdminLTE/pull/234)
 - `[TWEAK]` - Show percentage when placing mouse on progress bars [#233](https://github.com/pi-hole/AdminLTE/pull/233) [#235](https://github.com/pi-hole/AdminLTE/pull/235)
