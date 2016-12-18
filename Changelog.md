@@ -1,6 +1,12 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
 #### [Dev] - 2016-12-XX <-- Work in progress, not yet released!
+- `[NEW]` - Login page [#230](https://github.com/pi-hole/AdminLTE/pull/230)
+- `[FIX]` - Add hostname to allowed domains [#259](https://github.com/pi-hole/AdminLTE/pull/259)
+- `[TWEAK]` - Improved memory usage determination [#257](https://github.com/pi-hole/AdminLTE/pull/257)
+- `[TWEAK]` - Improved check if file is blocked or not [#243](https://github.com/pi-hole/AdminLTE/pull/243)
+- `[TWEAK]` - New gravity count logic [#244](https://github.com/pi-hole/AdminLTE/pull/244)
+- `[TWEAK]` - Removed unnecessary files [#246](https://github.com/pi-hole/AdminLTE/pull/246)
 - `[NEW]` - Settings page [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - Online networking information [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - **integrated Pi-Hole DHCP server** [#239](https://github.com/pi-hole/AdminLTE/pull/239)
