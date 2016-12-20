@@ -12,7 +12,7 @@
 - `[TWEAK]` - Removed unnecessary files [#246](https://github.com/pi-hole/AdminLTE/pull/246)
 - `[NEW]` - Settings page [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - Online networking information [#239](https://github.com/pi-hole/AdminLTE/pull/239)
-- `[NEW]` - **integrated Pi-Hole DHCP server** [#239](https://github.com/pi-hole/AdminLTE/pull/239)
+- `[NEW]` - **Integrated Pi-hole DHCP server** [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - Upstream DNS server settings [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - Online interface to completely disable logging [#239](https://github.com/pi-hole/AdminLTE/pull/239)
 - `[NEW]` - Possibility to edit entries not to by shown in Top Lists [#239](https://github.com/pi-hole/AdminLTE/pull/239)
