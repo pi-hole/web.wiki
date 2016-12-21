@@ -1,6 +1,9 @@
 #### For the main Pi-hole changelog [see here](https://github.com/pi-hole/pi-hole/wiki/Changelog)
 
-#### [2.0] - 2016-12-XX <-- Work in progress, not yet released!
+#### [DEV] <-- Work in progress, not yet released!
+- `[FIX]` - Support for Admin page running on a different port [#275](https://github.com/pi-hole/AdminLTE/pull/275)
+
+#### [2.0] - 2016-12-21 
 - `[TWEAK]` - Show percentage of blocked queries in graph tooltip [#269](https://github.com/pi-hole/AdminLTE/pull/269)
 - `[TWEAK]` - No DNS prefetching [#260](https://github.com/pi-hole/AdminLTE/pull/260)
 - `[NEW]` - Login page [#230](https://github.com/pi-hole/AdminLTE/pull/230)
